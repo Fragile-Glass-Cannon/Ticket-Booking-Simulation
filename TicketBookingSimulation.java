@@ -156,128 +156,142 @@ public class TicketBookingSimulation {
         Scanner kbd = new Scanner(System.in);
         int[][][] cinemaSeats = new int[][][]{ // MOVIES ——— (int[x][][])
                 { // 1: Action Blast ——— (int[][x][])
-                        { 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 }, // 1. 1:00 PM – Regular (₱450)
-                        { 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 }, // 2. 3:00 PM – Regular (₱450)
-                        { 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 }, // 3. 5:00 PM – 3D (₱950)
-                        { 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 }, // 4. 7:00 PM – Director’s Cut (₱1500)
+                        {0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, // 1. 1:00 PM – Regular (₱450)
+                        {0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, // 2. 3:00 PM – Regular (₱450)
+                        {0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, // 3. 5:00 PM – 3D (₱950)
+                        {0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, // 4. 7:00 PM – Director’s Cut (₱1500)
                 },
                 { // 2: Comedy Hour
-                        { 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 }, // 1. 1:00 PM – Regular (₱450)
-                        { 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 }, // 2. 3:00 PM – Regular (₱450)
-                        { 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 }, // 3. 5:00 PM – 3D (₱950)
-                        { 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 }, // 4. 7:00 PM – Director’s Cut (₱1500)
+                        {0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, // 1. 1:00 PM – Regular (₱450)
+                        {0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, // 2. 3:00 PM – Regular (₱450)
+                        {0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, // 3. 5:00 PM – 3D (₱950)
+                        {0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, // 4. 7:00 PM – Director’s Cut (₱1500)
                 },
                 { // 3: Drama Nights
-                        {0, 0, 0, 0, 0, 0, 0, 0, 0, 0 }, // 1. 1:00 PM – Regular (₱450)
-                        {0, 0, 0, 0, 0, 0, 0, 0, 0, 0 }, // 2. 3:00 PM – Regular (₱450)
-                        {0, 0, 0, 0, 0, 0, 0, 0, 0, 0 }, // 3. 5:00 PM – 3D (₱950)
-                        {0, 0, 0, 0, 0, 0, 0, 0, 0, 0 }, // 4. 7:00 PM – Director’s Cut (₱1500)
+                        {0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, // 1. 1:00 PM – Regular (₱450)
+                        {0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, // 2. 3:00 PM – Regular (₱450)
+                        {0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, // 3. 5:00 PM – 3D (₱950)
+                        {0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, // 4. 7:00 PM – Director’s Cut (₱1500)
                 },
                 { // 4: Sci-Fi Saga
-                        { 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 }, // 1. 1:00 PM – Regular (₱450)
-                        { 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 }, // 2. 3:00 PM – Regular (₱450)
-                        { 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 }, // 3. 5:00 PM – 3D (₱950)
-                        { 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 }, // 4. 7:00 PM – Director’s Cut (₱1500)
+                        {0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, // 1. 1:00 PM – Regular (₱450)
+                        {0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, // 2. 3:00 PM – Regular (₱450)
+                        {0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, // 3. 5:00 PM – 3D (₱950)
+                        {0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, // 4. 7:00 PM – Director’s Cut (₱1500)
                 },
         };
 
         String[][][] cinemaSeatName = new String[][][]{ // MOVIES ——— (String[x][][])
                 { // 1: Action Blast ——— (String[][x][])
-                        { "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT" }, // 1. 1:00 PM – Regular (₱450)
-                        { "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT" }, // 2. 3:00 PM – Regular (₱450)
-                        { "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT" }, // 3. 5:00 PM – 3D (₱950)
-                        { "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT" }, // 4. 7:00 PM – Director’s Cut (₱1500)
+                        {"VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT"}, // 1. 1:00 PM – Regular (₱450)
+                        {"VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT"}, // 2. 3:00 PM – Regular (₱450)
+                        {"VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT"}, // 3. 5:00 PM – 3D (₱950)
+                        {"VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT"}, // 4. 7:00 PM – Director’s Cut (₱1500)
                 },
                 { // 2: Comedy Hour
-                        { "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT" }, // 1. 1:00 PM – Regular (₱450)
-                        { "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT" }, // 2. 3:00 PM – Regular (₱450)
-                        { "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT" }, // 3. 5:00 PM – 3D (₱950)
-                        { "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT" }, // 4. 7:00 PM – Director’s Cut (₱1500)
+                        {"VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT"}, // 1. 1:00 PM – Regular (₱450)
+                        {"VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT"}, // 2. 3:00 PM – Regular (₱450)
+                        {"VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT"}, // 3. 5:00 PM – 3D (₱950)
+                        {"VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT"}, // 4. 7:00 PM – Director’s Cut (₱1500)
                 },
                 { // 3: Drama Nights
-                        { "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT" }, // 1. 1:00 PM – Regular (₱450)
-                        { "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT" }, // 2. 3:00 PM – Regular (₱450)
-                        { "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT" }, // 3. 5:00 PM – 3D (₱950)
-                        { "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT" }, // 4. 7:00 PM – Director’s Cut (₱1500)
+                        {"VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT"}, // 1. 1:00 PM – Regular (₱450)
+                        {"VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT"}, // 2. 3:00 PM – Regular (₱450)
+                        {"VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT"}, // 3. 5:00 PM – 3D (₱950)
+                        {"VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT"}, // 4. 7:00 PM – Director’s Cut (₱1500)
                 },
                 { // 4: Sci-Fi Saga
-                        { "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT" }, // 1. 1:00 PM – Regular (₱450)
-                        { "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT" }, // 2. 3:00 PM – Regular (₱450)
-                        { "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT" }, // 3. 5:00 PM – 3D (₱950)
-                        { "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT" }, // 4. 7:00 PM – Director’s Cut (₱1500)
+                        {"VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT"}, // 1. 1:00 PM – Regular (₱450)
+                        {"VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT"}, // 2. 3:00 PM – Regular (₱450)
+                        {"VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT"}, // 3. 5:00 PM – 3D (₱950)
+                        {"VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT", "VACANT"}, // 4. 7:00 PM – Director’s Cut (₱1500)
                 },
         };
 
 
-
-        System.out.println(" --- Ticket Booking System ---");
-        System.out.println("[1] Reserve Movie Ticket");
-        System.out.println("[2] Cancel Movie Ticket");
-        System.out.println("[3] Check Available Seats");
-        System.out.println("[4] Exit");
-        System.out.print("Select an option: ");
-        int choice = Integer.parseInt(kbd.nextLine());
-        while (choice < 1 || choice > 4) { // Choice restriction
-            System.out.println("[Warning]: Please select one of the options.");
+        while (true) {
+            System.out.println(" --- Ticket Booking System ---");
+            System.out.println("[1] Reserve Movie Ticket");
+            System.out.println("[2] Cancel Movie Ticket");
+            System.out.println("[3] Check Available Seats");
+            System.out.println("[4] Exit");
             System.out.print("Select an option: ");
-            choice = Integer.parseInt(kbd.nextLine());
-        } // Choice restriction
-        switch (choice) {
-            case 1:
-                int movieChoice = ChooseMovie();
-                int scheduleChoice = ScheduleMovie(movieChoice);
-                System.out.println("Available Seats:");
-                for (int seats = 0; seats < 10; seats++) {
-                    if (seats == 0) { System.out.print("\tFRONT ROW: | \t"); }
-                    //String status = "VACANT";
-                    //if (cinemaSeats[movieChoice][scheduleChoice][seats] == 0) { status = "VACANT"; }
-                    System.out.print("[" + (seats + 1) + "] " + cinemaSeatName[movieChoice][scheduleChoice][seats] + "\t|\t");
-                    if (seats == 4) { System.out.print("\n\tBACK ROW: | \t"); }
-                }
+            int choice = Integer.parseInt(kbd.nextLine());
+            while (choice < 1 || choice > 4) { // Choice restriction
+                System.out.println("[Warning]: Please select one of the options.");
+                System.out.print("Select an option: ");
+                choice = Integer.parseInt(kbd.nextLine());
+            } // Choice restriction
+            switch (choice) {
+                case 1:
+                    int movieChoice = ChooseMovie();
+                    int scheduleChoice = ScheduleMovie(movieChoice);
+                    System.out.println("Available Seats:");
+                    for (int seats = 0; seats < 10; seats++) {
+                        if (seats == 0) {
+                            System.out.print("\tFRONT ROW: | \t");
+                        }
+                        //String status = "VACANT";
+                        //if (cinemaSeats[movieChoice][scheduleChoice][seats] == 0) { status = "VACANT"; }
+                        System.out.print("[" + (seats + 1) + "] " + cinemaSeatName[movieChoice][scheduleChoice][seats] + "\t|\t");
+                        if (seats == 4) {
+                            System.out.print("\n\tBACK ROW: | \t");
+                        }
+                        if (seats == 9) {
+                            System.out.println();
+                        }
+                    }
 
-                System.out.println("\nWho will be reserving seats? ");
-                System.out.print("Enter reservation name: ");
-                String reservationName = kbd.nextLine();
+                    System.out.print("Enter reservation name: ");
+                    String reservationName = kbd.nextLine();
 
-                System.out.print("Enter number of seats to reserve: ");
-                int numberOfSeats = Integer.parseInt(kbd.nextLine());
-                while (numberOfSeats < 1 || numberOfSeats > 10) { // Choice restriction
-                    System.out.println("[Warning]: Please enter a valid number.");
                     System.out.print("Enter number of seats to reserve: ");
-                    numberOfSeats = Integer.parseInt(kbd.nextLine());
-                } // Choice restriction
-
-                for (int seatsReserved = 0; seatsReserved < numberOfSeats; seatsReserved++)  {
-                    System.out.print("Enter seat number: ");
-                    int seatNumber = Integer.parseInt(kbd.nextLine());
-                    while (seatNumber < 1 || seatNumber > 10) { // Choice restriction
-                        System.out.print("[Warning]: Please enter a valid seat number: ");
-                        seatNumber = Integer.parseInt(kbd.nextLine());
-                    } // Choice restriction
-                    
-                    while (cinemaSeats[movieChoice][scheduleChoice][seatNumber] == 0)  { // Choice restriction
-                        System.out.println("[Notice]: Seat " + seatNumber + " is currently occupied.");
-                        System.out.print("Enter another seat number: ");
-                        seatNumber = Integer.parseInt(kbd.nextLine());
+                    int numberOfSeats = Integer.parseInt(kbd.nextLine());
+                    while (numberOfSeats < 1 || numberOfSeats > 10) { // Choice restriction
+                        System.out.println("[Warning]: Please enter a valid number.");
+                        System.out.print("Enter number of seats to reserve: ");
+                        numberOfSeats = Integer.parseInt(kbd.nextLine());
                     } // Choice restriction
 
-                    cinemaSeats[movieChoice][scheduleChoice][seatNumber-1] = seatNumber;
-                    cinemaSeatName[movieChoice][scheduleChoice][seatNumber-1] = reservationName;
-                }
-                GetPrice(scheduleChoice, reservationName, numberOfSeats);
-                break;
-            case 3:
-                movieChoice = ChooseMovie();
-                scheduleChoice = ScheduleMovie(movieChoice);
-                for (int seats = 0; seats < 10; seats++) {
-                    if (seats == 0) { System.out.print("\tFRONT ROW: | \t"); }
-                    System.out.print("[" + (seats + 1) + "] " + cinemaSeatName[movieChoice][scheduleChoice][seats] + "\t|\t");
-                    if (seats == 4) { System.out.print("\n\tBACK ROW: | \t"); }
-                }
-            case 4:
-                System.out.println(" Thank you for using the Ticket Booking System! ");
-                System.exit(0);
-                break;
+                    int[] bookedSeats = new int[numberOfSeats];
+                    for (int seatsReserved = 0; seatsReserved < numberOfSeats; seatsReserved++) {
+                        System.out.print("Enter seat number: ");
+                        int seatNumber = Integer.parseInt(kbd.nextLine());
+                        while (seatNumber < 1 || seatNumber > 10) { // Choice restriction
+                            System.out.print("[Warning]: Please enter a valid seat number: ");
+                            seatNumber = Integer.parseInt(kbd.nextLine());
+                        } // Choice restriction
+
+                        while (cinemaSeats[movieChoice][scheduleChoice][seatNumber - 1] != 0) { // Choice restriction
+                            System.out.println("[Notice]: Seat " + seatNumber + " is currently occupied.");
+                            System.out.print("Enter another seat number: ");
+                            seatNumber = Integer.parseInt(kbd.nextLine());
+                        } // Choice restriction
+
+                        cinemaSeats[movieChoice][scheduleChoice][seatNumber - 1] = seatNumber;
+                        cinemaSeatName[movieChoice][scheduleChoice][seatNumber - 1] = reservationName;
+                        bookedSeats[seatsReserved] = seatNumber;
+                    }
+                    GetPrice(movieChoice, scheduleChoice, reservationName, numberOfSeats, bookedSeats);
+                    break;
+                case 3:
+                    movieChoice = ChooseMovie();
+                    scheduleChoice = ScheduleMovie(movieChoice);
+                    for (int seats = 0; seats < 10; seats++) {
+                        if (seats == 0) {
+                            System.out.print("\tFRONT ROW: | \t");
+                        }
+                        System.out.print("[" + (seats + 1) + "] " + cinemaSeatName[movieChoice][scheduleChoice][seats] + "\t|\t");
+                        if (seats == 4) {
+                            System.out.print("\n\tBACK ROW: | \t");
+                        }
+                    }
+                    break;
+                case 4:
+                    System.out.println(" Thank you for using the Ticket Booking System! ");
+                    System.exit(0);
+                    break;
+            }
         }
     }
 
@@ -312,7 +326,7 @@ public class TicketBookingSimulation {
         System.out.println("[4] 7:00 PM – Director’s Cut (₱1500)");
         System.out.print("Select showtime: ");
         int scheduleChoice = Integer.parseInt(rsrv.nextLine());
-        
+
         while (scheduleChoice < 1 || scheduleChoice > 4) { // Choice restriction
             System.out.println("[Warning]: Please choose from the given choices.");
             System.out.print("Select a showtime: ");
@@ -322,7 +336,7 @@ public class TicketBookingSimulation {
         return scheduleChoice - 1;
     }
 
-    public static void GetPrice(int scheduleChoice, String reservationName, int seatsReserved) {
+    public static void GetPrice(int movieChoice, int scheduleChoice, String reservationName, int seatsReserved, int[] bookedSeats) {
         /**
          * Total cost: ₱1900
          * Enter payment amount: 2000
@@ -334,11 +348,14 @@ public class TicketBookingSimulation {
          * Reserved Seats: [1], [2]
          */
         Scanner kbd = new Scanner(System.in);
-        int[] schedulePrice =  {450, 450, 950, 1500};
+        int[] schedulePrice = {450, 450, 950, 1500};
+        String[] movieName = {"Action Blast", "Comedy Hour", "Drama Nights", "Sci-Fi Saga"};
+        String[] schedule = {"1:00 PM", "3:00 PM", "5:00 PM", "7:00 PM"};
         System.out.println("Total cost: ₱" + (schedulePrice[scheduleChoice] * seatsReserved));
         System.out.print("Enter payment amount: ");
         int cashTendered = Integer.parseInt(kbd.nextLine());
-        while (cashTendered < (schedulePrice[scheduleChoice] * seatsReserved)) {
+
+        while (cashTendered < (schedulePrice[scheduleChoice] * seatsReserved)) { // Code for when the cash is not enough
             System.out.println("[Notice]: The amount of cash tendered is not enough");
             System.out.println("Would you like to make a different transaction or will you offer a new amount?");
             System.out.println("[1] Enter new transaction (Return to menu)");
@@ -351,10 +368,22 @@ public class TicketBookingSimulation {
                 choice = Integer.parseInt(kbd.nextLine());
             } // Choice restriction
 
-            if (current wip){}
         }
-    }
 
+        System.out.println("Payment Successful! ");
+        System.out.println("Change: ₱" + (cashTendered - (schedulePrice[scheduleChoice] * seatsReserved)));
+        System.out.println("Booking confirmed for " + reservationName);
+        System.out.println("Movie: " + movieName[movieChoice]);
+        System.out.println("Schedule: " + schedule[scheduleChoice]);
+        System.out.print("Reserved Seats: ");
+        for (int i = 0; i < bookedSeats.length; i++) {
+            System.out.print("[" + bookedSeats[i] + "]");
+            if (i < bookedSeats.length - 1) {
+                System.out.print(", ");
+            }
+        }
+        System.out.println();
+    }
     /* public static void ShowAvailableSeats(int movieChoice, int scheduleChoice) {
         System.out.println("Available Seats:");
         for (int seats = 0; seats < 10; seats++) {
