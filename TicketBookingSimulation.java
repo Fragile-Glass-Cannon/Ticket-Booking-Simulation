@@ -252,6 +252,8 @@ public class TicketBookingSimulation {
                         numberOfSeats = Integer.parseInt(kbd.nextLine());
                     } // Choice restriction
 
+                    // ENTER RESTRICTION CODE WHEN numberOfSeats IS GREATER THAN NUMBER OF AVAILABLE SEATS
+
                     int[] bookedSeats = new int[numberOfSeats];
                     for (int seatsReserved = 0; seatsReserved < numberOfSeats; seatsReserved++) {
                         System.out.print("Enter seat number: ");
